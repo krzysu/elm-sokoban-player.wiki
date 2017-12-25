@@ -13,3 +13,6 @@
 * [https://www.letslogic.com/](https://www.letslogic.com/)
 * [https://www.sokobanonline.com/community](https://www.sokobanonline.com/community)
 * [http://www.game-sokoban.com/](http://www.game-sokoban.com/)
+
+## Existing online players
+* [https://sokoban.info/](https://sokoban.info/)
