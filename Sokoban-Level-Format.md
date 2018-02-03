@@ -1,7 +1,7 @@
-# Sokoban Level Format
+## Sokoban Level Format
 
 details here
 
-# Where to find levels?
+## Where to find levels?
 
 list of links here
