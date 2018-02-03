@@ -22,7 +22,7 @@ The simplest solvable level looks like this:
 
 ## Where to find levels?
 
-There are a lot of websites where you can find ready levels, here are a few as examples:
+There are a lot of websites where you can find ready levels, here are a few examples:
 
 - http://www.sourcecode.se/sokoban/levels
 - https://sokoban-game.com/packs
